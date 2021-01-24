@@ -4,17 +4,15 @@
 -------------------------------------------------
 **How to run:**
 
-On Windows: Extract and double click
+On Windows/Linux: Extract and double click
 
-On Mac/Linux: 
+On Mac: 
 1. Extract
-2. Open terminal and navigate to location where `neothesia` file is
-3. run `chmod +x ./neothesia` (to make it executable)
-4. run `./neothesia`
+2. Right click + open
 -------------------------------------------------
-**How to get working audio out:**
+**How to get working audio out:** (on Macos audio out is included out of the box)
 - download `default.sf2` file from `releases` page
-- Place default.sf2 in the same dir as executable (to make it a default one)
+- Place `default.sf2` in the same dir as executable (to make it a default one)
 - Or select any sf2 file from the in-app menu
 
 
