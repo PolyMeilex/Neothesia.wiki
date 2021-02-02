@@ -26,3 +26,21 @@ On Mac:
 - `Tab` to open file select dialog
 - `Left/Right` to change output
 - `Enter` to start playing
+
+-------------------------------------------------
+#### How to change color schema
+it is available in `setting.ron` (file created automatically after first launch of neothesia):
+```rust
+Config(
+    color_schema: [
+        (
+            base: (93, 188, 255), // Color of white keys
+            dark: (48, 124, 255), // Color of black keys
+        ),
+        (
+            base: (210, 89, 222),
+            dark: (125, 69, 134),
+        ),
+    ],
+)
+```
