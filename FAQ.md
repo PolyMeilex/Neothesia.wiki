@@ -21,6 +21,7 @@ On Mac:
 - `Left/Right` rewinds (`shift` makes it faster)
 - `Up/Down` changes the speed (`shift` makes it faster)
 - `-/+` adjusts sound offset/delay (`shift` makes it faster) - offset is just used if your headset is lagging behind
+- `PageUp/PageDown` adjusts animation/waterfall speed
 
 **Shortcuts In Main Menu:**
 - `Tab` to open file select dialog
